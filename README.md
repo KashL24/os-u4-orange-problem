@@ -37,7 +37,8 @@ _Deterministic tree structure verification_
 
 **Screenshot 3a**  
 _Using `pes add` and staging files_
-<img width="665" height="99" alt="3A" src="https://github.com/user-attachments/assets/001b1b9a-52c6-4e15-8ee3-b3266f325652" />
+<img width="588" height="466" alt="Screenshot 2026-04-21 at 9 36 35 PM" src="https://github.com/user-attachments/assets/db36c1e0-a5ff-497f-b118-e9a82355a7d6" />
+
 
 
 **Screenshot 3b**  
